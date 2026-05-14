@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm config get prefix)",
+      "Bash(openspec instructions *)",
+      "Bash(openspec status *)",
+      "Bash(openspec list *)",
+      "PowerShell(py *)",
+      "PowerShell(winget install *)",
+      "PowerShell(& \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\.venv\\\\Scripts\\\\pip.exe\" install -r \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\requirements.txt\" -r \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\requirements-dev.txt\")",
+      "PowerShell($env:TESTING = \"true\"; & \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\.venv\\\\Scripts\\\\pytest.exe\" \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\tests\\\\\" -v 2>&1)",
+      "PowerShell($env:TESTING = \"true\"; & \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\.venv\\\\Scripts\\\\pytest.exe\" \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\tests\\\\\" -v 2>&1 | Select-Object -Last 20)",
+      "PowerShell($env:TESTING = \"true\"; & \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\.venv\\\\Scripts\\\\pytest.exe\" \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\tests\\\\\" -v 2>&1 | Select-Object -Last 15)",
+      "PowerShell($env:TESTING = \"true\"; & \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\.venv\\\\Scripts\\\\pytest.exe\" \"C:\\\\Users\\\\gabri\\\\OneDrive\\\\Documentos\\\\Projetos\\\\openspec-zeppelin-manager\\\\backend\\\\tests\\\\\" -q 2>&1 | Select-Object -Last 5)"
+    ]
+  }
+}
